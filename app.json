@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "multi-calendar",
+    "slug": "multi-calendar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "entryPoint": "./App.js",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+
+    "android": {
+      "package": "com.imtharun.multicalendar",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      }
+    },
+
+    "ios": {
+      "supportsTablet": true
+    },
+
+    "web": {
+      "output": "static"
+    },
+
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+
+    "extra": {
+      "eas": {
+        "projectId": "4087e220-906b-4e57-a9a0-dde44ba3bac2"
+      }
+    }
+  }
+}
